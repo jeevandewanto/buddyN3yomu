@@ -1,0 +1,6 @@
+/* BIZ UDPGothic / BIZ UDPMincho (SIL Open Font License 1.1, see OFL-*.txt),
+   subset to the characters used in index.html and served locally for offline use. */
+@font-face{font-family:"BIZ UDPGothic";font-style:normal;font-weight:400;font-display:swap;src:url(BIZUDPGothic-Regular.woff2) format("woff2")}
+@font-face{font-family:"BIZ UDPGothic";font-style:normal;font-weight:700;font-display:swap;src:url(BIZUDPGothic-Bold.woff2) format("woff2")}
+@font-face{font-family:"BIZ UDPMincho";font-style:normal;font-weight:400;font-display:swap;src:url(BIZUDPMincho-Regular.woff2) format("woff2")}
+@font-face{font-family:"BIZ UDPMincho";font-style:normal;font-weight:700;font-display:swap;src:url(BIZUDPMincho-Bold.woff2) format("woff2")}
