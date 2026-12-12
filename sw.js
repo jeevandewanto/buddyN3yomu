@@ -1,7 +1,7 @@
 // Bump CACHE_VERSION every time any file in the app changes (index.html, fonts,
 // icons, manifest). A new value makes installed copies download the new files
 // and delete the old cache.
-const CACHE_VERSION = "v4";
+const CACHE_VERSION = "v5";
 const CACHE_NAME = `buddy-n3-reader-${CACHE_VERSION}`;
 
 // Every file the app needs, relative to this script's location.
