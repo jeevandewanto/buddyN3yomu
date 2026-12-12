@@ -101,7 +101,10 @@ textarea{width:100%;min-height:180px;font:18px/1.9 "BIZ UDPMincho",serif;padding
 .used{display:flex;flex-wrap:wrap;gap:5px}
 .used span{font:15px "BIZ UDPMincho",serif;padding:3px 8px;border-radius:5px;border:1px solid var(--line);color:var(--muted)}
 .used span.on{background:var(--hl);color:#1b1c20;border-color:transparent}
-.cov{padding-block:22px 48px}
+.cov{padding-block:22px 32px}
+.foot{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px));font-size:13px;color:var(--muted)}
+.foot p{margin:0;border-top:1px solid var(--line);padding-top:16px}
+.foot a{color:inherit;text-underline-offset:3px}
 .cov summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px}
@@ -204,6 +207,7 @@ html.wl-open{overflow:hidden}
   <div><h3 id="wCount">使った単語</h3><div class="used" id="wUsed"></div></div>
 </div></section>
 <section class="wrap cov"><details id="covD"><summary id="covS">この課の単語一覧</summary><div class="scroll"><table><thead><tr><th>単語</th><th>読み</th><th>意味</th><th>出てくる読み物</th></tr></thead><tbody id="covB"></tbody></table></div></details></section>
+<footer class="wrap foot"><p>作成 <a href="https://github.com/jeevandewanto" rel="author noopener" target="_blank">@jeevandewanto</a></p></footer>
 <div id="gloss" hidden><button class="x" id="gx" aria-label="閉じる">×</button><div><span class="gw" id="gw"></span><span class="gr" id="gr"></span></div><div class="ge" id="ge"></div><div class="gn" id="gn" hidden></div><div class="gm" id="gm"></div><div class="gb" id="gb" hidden><button id="gedit">編集</button><button id="glist">私の単語を開く</button></div></div>
 <div class="wcard" id="wcard" hidden role="dialog" aria-modal="false" aria-labelledby="wcT">
   <div class="wch"><b id="wcT">単語を保存</b><span id="wcS"></span></div>
