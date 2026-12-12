@@ -16,6 +16,25 @@ as an installable web app (PWA) for GitHub Pages.
 
 All paths are relative, so the site works from `https://<username>.github.io/<repo-name>/`.
 
+## 私の単語 (personal word list)
+
+Select a word in a passage (long-press on a phone, drag on a computer) and tap
+**＋ 保存** to save it with its reading, meaning, a note and the sentence it
+came from. Saved words get a dotted underline in the passages. The toolbar
+button **私の単語** opens the list, with filters by unit, 未入力 (meaning
+still blank) and learned words, plus JSON export/import and TSV copy.
+
+Everything stays in the browser's `localStorage`, which is per device and
+per browser: use **JSONで書き出す** to back up or move the list.
+
+| Key | Contents |
+| --- | --- |
+| `bnr_read` | Passages marked as read |
+| `bnr_prefs` | Furigana and marker settings |
+| `bnr_draft_<unit>` | Writing drafts |
+| `bnr_words` | 私の単語 entries |
+| `bnr_wlprefs` | 私の単語 list filters and sort |
+
 ## Updating the content: bump `CACHE_VERSION`
 
 The installed app serves files from its offline cache. **Every time you change
